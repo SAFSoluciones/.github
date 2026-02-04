@@ -1,5 +1,5 @@
 # 
-Configuraciones globales y plantillas predeterminadas (Templates) para toda la organización.
+Plantillas predeterminadas (Templates) para toda la organización.
 
 # ⚙️ .github - SAFSoluciones
 

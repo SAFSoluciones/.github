@@ -2,7 +2,6 @@
 **Ticket:** [ID-TICKET]
 
 ## 🛠️ Resumen Técnico
-## 🧠 Contexto para el Revisor (Code Review)
 ## ✅ Checklist de Calidad
 Por favor, verifica lo siguiente antes de solicitar revisión:
 
